@@ -1,0 +1,4 @@
+SELECT Name, COUNT(*) AS DuplicateCount
+FROM Employee
+GROUP BY Name
+HAVING COUNT(*) > 1;

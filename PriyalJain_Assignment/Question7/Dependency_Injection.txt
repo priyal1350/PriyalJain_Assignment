@@ -1,0 +1,13 @@
+Dependency Injection in ASP.NET Core
+
+Dependency Injection (DI) in ASP.NET Core is a built-in feature that helps achieve loose coupling between components by providing required dependencies from external sources instead of creating them internally.
+
+It is implemented in three main steps:
+
+Create an interface and its implementation (service class).
+Register the service in Program.cs using methods such as AddScoped, AddTransient, or AddSingleton.
+Inject the dependency into a controller or class using constructor injection.
+
+At runtime, ASP.NET Core automatically resolves and injects the required dependencies.
+
+This approach improves the application’s maintainability, testability, and flexibility.
